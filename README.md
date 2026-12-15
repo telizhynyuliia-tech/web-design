@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Smart Fridge — Frontend
 
 ### Intelligent Food Management System
@@ -59,3 +60,7 @@ The project is currently focused on frontend design, interface development, and 
 ---
 
 *Smart technology, connected data, and a better way to manage everyday food.*
+=======
+# web-design
+A creative space for web design inspiration, visual experiments, and interactive website projects.
+>>>>>>> origin/main
