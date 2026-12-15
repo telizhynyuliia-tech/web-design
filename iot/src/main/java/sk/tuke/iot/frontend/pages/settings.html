@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <meta name="theme-color" content="#000000">
+    <title>Settings</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+<div class="container">
+    <h1>Settings</h1>
+
+    <!-- Shelf settings -->
+    <h2>Shelves</h2>
+    <div id="settings-shelves">
+        <div class="loading">Loading...</div>
+    </div>
+
+    <!-- Climate threshold values -->
+    <h2>Threshold Values</h2>
+    <div class="card">
+        <label>Min. temperature (°C)</label>
+        <input type="number" id="min-temp" value="2">
+
+        <label>Max. temperature (°C)</label>
+        <input type="number" id="max-temp" value="8">
+
+        <label>Min. humidity (%)</label>
+        <input type="number" id="min-humidity" value="40">
+
+        <label>Max. humidity (%)</label>
+        <input type="number" id="max-humidity" value="95">
+
+        <label>Air quality threshold (ppm)</label>
+        <input type="number" id="air-threshold" value="150">
+
+        <button class="btn btn-primary" onclick="saveThresholds()">
+            Save Threshold Values
+        </button>
+    </div>
+</div>
+
+<!-- Bottom navigation -->
+<div class="nav">
+    <a href="notifications.html" class="nav-btn active">Notifications</a>
+    <a href="fridge.html" class="nav-btn">Fridge</a>
+    <a href="shopping-list.html" class="nav-btn">Shopping</a>
+    <a href="settings.html" class="nav-btn">Settings</a>
+</div>
+
+<script src="../js/api.js"></script>
+<script src="../js/settings.js"></script>
+</body>
+</html>

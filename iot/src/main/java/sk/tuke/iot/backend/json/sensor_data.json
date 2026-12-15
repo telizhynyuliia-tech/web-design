@@ -1,0 +1,42 @@
+{
+  "weight_1" : {
+    "metrics" : [ {
+      "unit" : "gram",
+      "dt" : "2026-01-27T21:43:21Z",
+      "value" : 365,
+      "name" : "weight_1"
+    } ]
+  },
+  "weight_2" : {
+    "metrics" : [ {
+      "unit" : "gram",
+      "dt" : "2026-01-27T21:43:21Z",
+      "value" : 119,
+      "name" : "weight_2"
+    } ]
+  },
+  "temperature" : {
+    "metrics" : [ {
+      "unit" : "celsius",
+      "dt" : "2026-01-27T21:43:21Z",
+      "value" : 20,
+      "name" : "temperature"
+    } ]
+  },
+  "humidity" : {
+    "metrics" : [ {
+      "unit" : "percent",
+      "dt" : "2026-01-27T21:43:21Z",
+      "value" : 30,
+      "name" : "humidity"
+    } ]
+  },
+  "air_quality" : {
+    "metrics" : [ {
+      "unit" : "ppm",
+      "dt" : "2026-01-27T21:43:21Z",
+      "value" : 9,
+      "name" : "air_quality"
+    } ]
+  }
+}

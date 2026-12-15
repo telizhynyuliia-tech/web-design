@@ -1,0 +1,30 @@
+{
+  "shelves": [
+    {
+      "id": 1,
+      "name": "Shelf 1 - Dairy",
+      "weightSensor": "weight_1",
+      "targetWeight": 600.0,
+      "unit": "g"
+    },
+    {
+      "id": 2,
+      "name": "Shelf 2 - Vegetables",
+      "weightSensor": "weight_2",
+      "targetWeight": 500.0,
+      "unit": "g"
+    }
+  ],
+  "climateThresholds": {
+    "minTemperature": 2.0,
+    "maxTemperature": 8.0,
+    "minHumidity": 40.0,
+    "maxHumidity": 95.0,
+    "airQualityThreshold": 150.0
+  },
+  "settings": {
+    "notificationsEnabled": true,
+    "climateMonitoringEnabled": true,
+    "autoAddToShoppingList": true
+  }
+}

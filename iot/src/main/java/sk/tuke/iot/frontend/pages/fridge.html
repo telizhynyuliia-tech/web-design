@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <meta name="theme-color" content="#000000">
+    <title>Fridge</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+<div class="container">
+    <h1>Refrigerator</h1>
+
+    <!-- Climate -->
+    <h2>Climate</h2>
+    <div class="climate-info" id="climate-info">
+        <div class="climate-item">
+            <div class="climate-value" id="climate-temp">-</div>
+            <div class="climate-label">Temperature</div>
+        </div>
+        <div class="climate-item">
+            <div class="climate-value" id="climate-humidity">-</div>
+            <div class="climate-label">Humidity</div>
+        </div>
+        <div class="climate-item">
+            <div class="climate-value" id="climate-air">-</div>
+            <div class="climate-label">Air</div>
+        </div>
+    </div>
+
+    <!-- Shelves -->
+    <h2>Shelves</h2>
+    <div id="shelves-list">
+        <div class="loading">Loading...</div>
+    </div>
+</div>
+
+<!-- Bottom navigation -->
+<div class="nav">
+    <a href="notifications.html" class="nav-btn active">Notifications</a>
+    <a href="fridge.html" class="nav-btn">Fridge</a>
+    <a href="shopping-list.html" class="nav-btn">Shopping</a>
+    <a href="settings.html" class="nav-btn">Settings</a>
+</div>
+
+<script src="../js/api.js"></script>
+<script src="../js/fridge.js"></script>
+</body>
+</html>

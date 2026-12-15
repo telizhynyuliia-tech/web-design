@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <meta name="theme-color" content="#000000">
+    <title>Notifications</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+<div class="container">
+    <h1>🔔 Notifications</h1>
+
+    <!-- Statistics -->
+    <div class="stats">
+        <div class="stat-card">
+            <div class="stat-number" id="stat-low-stock">-</div>
+            <div class="stat-label">Low<br>Stock</div>
+        </div>
+        <div class="stat-card">
+            <div class="stat-number" id="stat-spoiled">-</div>
+            <div class="stat-label">Spoiled</div>
+        </div>
+        <div class="stat-card">
+            <div class="stat-number" id="stat-unread">-</div>
+            <div class="stat-label">Unread</div>
+        </div>
+    </div>
+
+    <!-- Notifications list -->
+    <div id="notifications-list">
+        <div class="loading">Loading...</div>
+    </div>
+</div>
+
+<!-- Bottom navigation -->
+<div class="nav">
+    <a href="notifications.html" class="nav-btn active">Notifications</a>
+    <a href="fridge.html" class="nav-btn">Fridge</a>
+    <a href="shopping-list.html" class="nav-btn">Shopping</a>
+    <a href="settings.html" class="nav-btn">Settings</a>
+</div>
+
+<script src="../js/api.js"></script>
+<script src="../js/notifications.js"></script>
+</body>
+</html>

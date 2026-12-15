@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <meta name="theme-color" content="#000000">
+    <title>Shopping List</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+<div class="container">
+    <h1> Shopping List</h1>
+
+    <!-- Action buttons -->
+    <div style="display: flex; gap: 10px; margin-bottom: 20px;">
+        <button class="btn btn-primary" onclick="showAddForm()" style="flex: 1;">
+             Add
+        </button>
+        <button class="btn btn-danger" onclick="clearPurchased()" style="flex: 1;">
+             Clear
+        </button>
+    </div>
+
+    <!-- Add form (hidden by default) -->
+    <div id="add-form" style="display: none; margin-bottom: 20px;">
+        <div class="card">
+            <h3 style="margin-bottom: 15px; color: #fff;">New Item</h3>
+            <input type="text" id="new-item-name" placeholder="Item name">
+            <input type="number" id="new-item-amount" placeholder="Quantity">
+            <input type="text" id="new-item-unit" placeholder="Unit (g, pcs, l)">
+            <div style="display: flex; gap: 10px;">
+                <button class="btn btn-success" onclick="addNewItem()" style="flex: 1;">Add</button>
+                <button class="btn" onclick="hideAddForm()" style="flex: 1;">Cancel</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Shopping list -->
+    <div id="shopping-list">
+        <div class="loading">Loading...</div>
+    </div>
+</div>
+
+<!-- Bottom navigation -->
+<div class="nav">
+    <a href="notifications.html" class="nav-btn active">Notifications</a>
+    <a href="fridge.html" class="nav-btn">Fridge</a>
+    <a href="shopping-list.html" class="nav-btn">Shopping</a>
+    <a href="settings.html" class="nav-btn">Settings</a>
+</div>
+
+<script src="../js/api.js"></script>
+<script src="../js/shopping-list.js"></script>
+</body>
+</html>

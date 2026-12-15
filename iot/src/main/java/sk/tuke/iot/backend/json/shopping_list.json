@@ -1,0 +1,26 @@
+{
+  "items": [
+    {
+      "itemName": "Shelf 2 - Vegetables",
+      "unit": "g",
+      "addedAt": "2026-01-28T08:06:13.3061262",
+      "shelfId": 2.0,
+      "targetAmount": 500.0,
+      "autoAdded": true,
+      "details": "",
+      "id": 1.0,
+      "isPurchased": false
+    },
+    {
+      "itemName": "Shelf 1 - Dairy",
+      "unit": "g",
+      "addedAt": "2026-01-28T08:12:25.5074113",
+      "shelfId": 1,
+      "targetAmount": 600.0,
+      "autoAdded": true,
+      "details": "",
+      "id": 2,
+      "isPurchased": false
+    }
+  ]
+}

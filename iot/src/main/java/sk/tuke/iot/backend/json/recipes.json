@@ -1,0 +1,58 @@
+{
+  "latest_sensor_data" : {
+    "metrics" : [ {
+      "unit" : "celsius",
+      "dt" : "2026-01-26T14:11:56Z",
+      "value" : 24,
+      "name" : "temperature"
+    }, {
+      "unit" : "percent",
+      "dt" : "2026-01-26T14:11:56Z",
+      "value" : 39,
+      "name" : "humidity"
+    }, {
+      "unit" : "ppm",
+      "dt" : "2026-01-26T14:11:56Z",
+      "value" : 9,
+      "name" : "air_quality"
+    }, {
+      "unit" : "gram",
+      "dt" : "2026-01-26T14:11:56Z",
+      "value" : -4,
+      "name" : "weight_1"
+    }, {
+      "unit" : "gram",
+      "dt" : "2026-01-26T14:11:56Z",
+      "value" : 2,
+      "name" : "weight_2"
+    }, {
+      "unit" : "celsius",
+      "dt" : "2026-01-26T14:12:03Z",
+      "value" : 24,
+      "name" : "temperature"
+    }, {
+      "unit" : "percent",
+      "dt" : "2026-01-26T14:12:03Z",
+      "value" : 39,
+      "name" : "humidity"
+    }, {
+      "unit" : "ppm",
+      "dt" : "2026-01-26T14:12:03Z",
+      "value" : 9,
+      "name" : "air_quality"
+    }, {
+      "unit" : "gram",
+      "dt" : "2026-01-26T14:12:03Z",
+      "value" : -4,
+      "name" : "weight_1"
+    }, {
+      "unit" : "gram",
+      "dt" : "2026-01-26T14:12:03Z",
+      "value" : 2,
+      "name" : "weight_2"
+    } ],
+    "dt" : "2026-01-26T14:12:08Z",
+    "received_at" : "2026-01-26T15:12:08.8997585",
+    "topic" : "household/rv506kj/thsensor/rv506kj/data"
+  }
+}

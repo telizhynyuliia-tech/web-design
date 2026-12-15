@@ -1,0 +1,404 @@
+/* General styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    background: #000;
+    color: #fff;
+    min-height: 100vh;
+    padding: 0;
+}
+
+.container {
+    max-width: 600px;
+    margin: 0 auto;
+    background: #111;
+    min-height: 100vh;
+    padding: 15px;
+}
+
+/* Navigation (bottom panel) */
+.nav {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    background: #1a1a1a;
+    display: flex;
+    justify-content: space-around;
+    padding: 10px 0;
+    border-top: 1px solid #333;
+    z-index: 1000;
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+.nav-btn {
+    padding: 8px 12px;
+    background: transparent;
+    color: #888;
+    border: none;
+    cursor: pointer;
+    font-size: 24px;
+    text-decoration: none;
+    transition: color 0.2s;
+}
+
+.nav-btn.active {
+    color: #fff;
+}
+
+/* Bottom padding for navigation */
+.container {
+    padding-bottom: 80px;
+}
+
+/* Headers */
+h1 {
+    color: #fff;
+    margin-bottom: 20px;
+    font-size: 24px;
+    font-weight: 600;
+}
+
+h2 {
+    color: #fff;
+    margin: 25px 0 15px 0;
+    font-size: 18px;
+    font-weight: 500;
+}
+
+/* Statistics */
+.stats {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 10px;
+    margin-bottom: 25px;
+}
+
+.stat-card {
+    background: #1a1a1a;
+    padding: 20px;
+    border-radius: 12px;
+    text-align: center;
+    border: 1px solid #2a2a2a;
+}
+
+.stat-number {
+    font-size: 36px;
+    font-weight: bold;
+    margin-bottom: 8px;
+    color: #fff;
+}
+
+.stat-label {
+    font-size: 12px;
+    color: #888;
+}
+
+/* Notifications */
+.notification {
+    background: #1a1a1a;
+    border-radius: 12px;
+    padding: 15px;
+    margin-bottom: 10px;
+    border-left: 3px solid #666;
+}
+
+.notification.warning {
+    border-left-color: #ff9500;
+}
+
+.notification.critical {
+    border-left-color: #ff3b30;
+}
+
+.notification-message {
+    font-size: 15px;
+    color: #fff;
+    margin-bottom: 6px;
+    line-height: 1.4;
+}
+
+.notification-time {
+    font-size: 12px;
+    color: #666;
+}
+
+/* Cards */
+.card {
+    background: #1a1a1a;
+    border-radius: 12px;
+    padding: 15px;
+    margin-bottom: 10px;
+    border: 1px solid #2a2a2a;
+}
+
+.card-title {
+    font-size: 16px;
+    font-weight: 600;
+    margin-bottom: 10px;
+    color: #fff;
+}
+
+.card-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 8px 0;
+    border-bottom: 1px solid #2a2a2a;
+}
+
+.card-row:last-child {
+    border-bottom: none;
+}
+
+.card-label {
+    font-size: 14px;
+    color: #888;
+}
+
+.card-value {
+    font-size: 15px;
+    color: #fff;
+    font-weight: 500;
+}
+
+/* Statuses */
+.status-ok {
+    color: #30d158;
+}
+
+.status-low {
+    color: #ff9500;
+}
+
+.status-error {
+    color: #ff3b30;
+}
+
+/* Buttons */
+.btn {
+    padding: 12px 20px;
+    background: #1a1a1a;
+    color: #fff;
+    border: 1px solid #333;
+    border-radius: 10px;
+    cursor: pointer;
+    font-size: 15px;
+    width: 100%;
+    margin-top: 10px;
+}
+
+.btn:active {
+    background: #2a2a2a;
+}
+
+.btn-primary {
+    background: #0a84ff;
+    border: none;
+}
+
+.btn-primary:active {
+    background: #0070e0;
+}
+
+.btn-danger {
+    background: #ff3b30;
+    border: none;
+}
+
+.btn-danger:active {
+    background: #e0342a;
+}
+
+.btn-success {
+    background: #30d158;
+    border: none;
+    color: #000;
+}
+
+.btn-success:active {
+    background: #28b84a;
+}
+
+/* Shopping list */
+.shopping-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px;
+    background: #1a1a1a;
+    border-radius: 12px;
+    margin-bottom: 10px;
+    border: 1px solid #2a2a2a;
+}
+
+.shopping-item.purchased {
+    opacity: 0.4;
+}
+
+.shopping-item-info {
+    flex: 1;
+}
+
+.shopping-item-name {
+    font-size: 15px;
+    color: #fff;
+    margin-bottom: 4px;
+}
+
+.shopping-item-details {
+    font-size: 13px;
+    color: #666;
+}
+
+.shopping-item-actions {
+    display: flex;
+    gap: 10px;
+}
+
+.icon-btn {
+    background: transparent;
+    border: none;
+    font-size: 20px;
+    cursor: pointer;
+    padding: 5px;
+    color: #888;
+}
+
+.icon-btn:active {
+    color: #fff;
+}
+
+/* Climate */
+.climate-info {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 10px;
+    margin: 15px 0;
+}
+
+.climate-item {
+    background: #1a1a1a;
+    padding: 15px;
+    border-radius: 12px;
+    text-align: center;
+    border: 1px solid #2a2a2a;
+}
+
+.climate-value {
+    font-size: 24px;
+    font-weight: bold;
+    color: #fff;
+    margin-bottom: 5px;
+}
+
+.climate-label {
+    font-size: 11px;
+    color: #888;
+    text-transform: uppercase;
+}
+
+/* Shelves */
+.shelf-card {
+    background: #1a1a1a;
+    border-radius: 12px;
+    padding: 15px;
+    margin-bottom: 10px;
+    border: 1px solid #2a2a2a;
+}
+
+.shelf-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 12px;
+}
+
+.shelf-name {
+    font-size: 16px;
+    font-weight: 600;
+    color: #fff;
+}
+
+.shelf-weight {
+    font-size: 20px;
+    font-weight: bold;
+    color: #fff;
+    text-align: center;
+    margin: 10px 0;
+}
+
+.shelf-target {
+    font-size: 13px;
+    color: #666;
+    text-align: center;
+    margin-bottom: 10px;
+}
+
+.shelf-products {
+    font-size: 13px;
+    color: #888;
+    line-height: 1.6;
+}
+
+/* Forms */
+input, textarea {
+    width: 100%;
+    padding: 12px;
+    background: #1a1a1a;
+    border: 1px solid #333;
+    border-radius: 10px;
+    color: #fff;
+    font-size: 15px;
+    margin-bottom: 10px;
+}
+
+input:focus, textarea:focus {
+    outline: none;
+    border-color: #0a84ff;
+}
+
+label {
+    display: block;
+    font-size: 13px;
+    color: #888;
+    margin-bottom: 6px;
+    margin-top: 10px;
+}
+
+/* Loading */
+.loading {
+    text-align: center;
+    padding: 40px;
+    color: #666;
+    font-size: 15px;
+}
+
+/* Empty state */
+.empty-state {
+    text-align: center;
+    padding: 60px 20px;
+    color: #666;
+}
+
+.empty-state-icon {
+    font-size: 48px;
+    margin-bottom: 15px;
+}
+
+.empty-state-text {
+    font-size: 15px;
+}
+
+/* Divider */
+.divider {
+    height: 1px;
+    background: #2a2a2a;
+    margin: 20px 0;
+}
